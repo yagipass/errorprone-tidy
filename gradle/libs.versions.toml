@@ -1,7 +1,7 @@
 [versions]
 errorprone = "2.52.0"
 auto-service = "1.1.1"
-nullaway = "0.14.3"
+nullaway = "0.14.4"
 google-java-format = "2.0.0"
 spotless-member-order = "0.3.0"
 
