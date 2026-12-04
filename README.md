@@ -1,5 +1,7 @@
 # errorprone-tidy
 
+![errorprone-tidy banner](assets/banner.png)
+
 [![CI](https://github.com/yagipass/errorprone-tidy/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yagipass/errorprone-tidy/actions/workflows/ci.yml?query=branch%3Amain)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.yagipass/errorprone-tidy)](https://central.sonatype.com/artifact/io.github.yagipass/errorprone-tidy)
 [![Release](https://img.shields.io/github/v/release/yagipass/errorprone-tidy)](https://github.com/yagipass/errorprone-tidy/releases/latest)
